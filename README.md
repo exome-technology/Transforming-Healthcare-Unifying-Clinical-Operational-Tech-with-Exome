@@ -1,0 +1,2 @@
+# Transforming-Healthcare-Unifying-Clinical-Operational-Tech-with-Exome
+Exome is an AI-powered healthcare technology suite that unifies clinical, operational, and administrative intelligence. From voice-activated ER assistance to modular practice management and automated claims processing, Exome bridges data silos to deliver secure, HIPAA-compliant, and optimized workflows for smarter patient care.
